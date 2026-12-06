@@ -62,6 +62,8 @@ Not in this repository: a separate node agent, real network transfer between mac
 
 Read the security warning at the top of this README before running locally.
 
+Controlled private testing of the full BOL network happens only in a separately verified, isolated environment and requires explicit approval. This prototype is not a test network for outside participants.
+
 Requires Python 3.10+ and PostgreSQL.
 
 ```bash
@@ -108,9 +110,22 @@ The [journals](docs/dev_journal/) record the project's design work phase by phas
 | --- | --- |
 | Public prototype (this repo) | Single-node control plane: chunking, replicas, checksums, encryption, simulated failover |
 | Phases 11–14D | Documented in journals; code not public |
-| Current | Storage-path security hardening and isolated verification |
-| Next | Possession freshness and renewal |
-| Later | A controlled first deployment |
+
+### Engineering roadmap
+
+BOL follows a seven-stage engineering plan. The stages overlap, and a stage is only marked complete when there is evidence for it.
+
+| # | Stage | Status |
+| --- | --- | --- |
+| 1 | Architecture audit | In progress |
+| 2 | Documentation | Ongoing |
+| 3 | Security hardening | **Current focus** |
+| 4 | Possession freshness and renewal | Planned |
+| 5 | Adversarial certification | Planned |
+| 6 | Release preparation | Planned |
+| 7 | Controlled first deployment | Planned |
+
+Adversarial certification and release preparation both come before any deployment. Automated repair is a later goal and isn't part of the freshness and renewal stage.
 
 ### The broader direction
 

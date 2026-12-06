@@ -133,3 +133,9 @@ Public synchronization remains subject to sanitized documentation review,
 outgoing-history/privacy review, pull-request merge and verification of
 GitHub `main`. Private engineering history is not transferred to the public
 documentation branch.
+
+## Status update — November 13 public synchronization (note added 2026-12-06)
+
+The public synchronization step described above was completed on November 13,
+2026, when [PR #16](https://github.com/adityasirpal/BOL/pull/16) was merged into
+public `main`. The entries above are preserved as originally written.
