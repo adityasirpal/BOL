@@ -6,7 +6,7 @@ Verifiable storage across independent machines—designed for AI teams and regul
 
 <p align="center">
   <a href="#whats-in-this-repository">What's here</a> ·
-  <a href="docs/dev_journal/2026-11-23_security_hardening_checkpoint.md">Latest engineering journal</a> ·
+  <a href="docs/dev_journal/2026-12-12_customer_application_authentication.md">Latest engineering journal</a> ·
   <a href="#roadmap">Roadmap</a> ·
   <a href="#get-involved">Get involved</a> ·
   <a href="LICENSE">MIT License</a>
@@ -90,6 +90,10 @@ pytest
 - Test coverage is a small smoke suite only.
 - No automated scheduling, renewal or repair.
 
+## Customer application milestone
+
+BOL is developing its customer application separately alongside infrastructure security hardening. The customer application is not included in this public prototype checkout and currently uses synthetic storage. The founder first signed in successfully on December 10 in a controlled local environment. Controlled local authentication and synthetic account isolation verification closed on December 12. The first 20 invited testers remain the objective for a future controlled private beta.
+
 ## Development journals
 
 The [journals](docs/dev_journal/) record the project's design work phase by phase, including later work (Phases 12–14D) whose code is not public. Treat them as design notes and progress reports, not as documentation for this checkout.
@@ -141,6 +145,7 @@ Distribution, resilience, security, simplicity and participation guide that work
 
 ## Follow the engineering
 
+- [December 12 — Customer Application Foundation and End-to-End Authentication Verification](docs/dev_journal/2026-12-12_customer_application_authentication.md)
 - [November 23 — Security Hardening Checkpoint](docs/dev_journal/2026-11-23_security_hardening_checkpoint.md)
 - [November 12 — Engineering Operating Procedure](docs/dev_journal/2026-11-12_engineering_operating_procedure.md)
 - [Phase 14D — Certification Infrastructure](docs/dev_journal/2026-10-22_phase14d_certification_infrastructure.md)
@@ -168,7 +173,7 @@ Whitepaper: in development.
 
 **Aditya Sirpal — Founder & CEO**
 
-Building the Future of Internet.
+Building the Future of the Internet.
 
 BOL's public repository is licensed under the [MIT License](LICENSE).
 
