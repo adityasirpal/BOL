@@ -5,6 +5,7 @@ Verifiable storage across independent machines—designed for AI teams and regul
 </p>
 
 <p align="center">
+  <a href="https://iambol.com">Official website</a> ·
   <a href="#whats-in-this-repository">What's here</a> ·
   <a href="docs/dev_journal/2026-12-12_customer_application_authentication.md">Latest engineering journal</a> ·
   <a href="#roadmap">Roadmap</a> ·
