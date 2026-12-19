@@ -4,7 +4,9 @@
   <img src="bol-overview.png" width="100%">
 </p>
 
-## Current Architecture
+## Public prototype architecture
+
+The public prototype runs on one machine. The storage nodes in this diagram are simulated.
 
 ```text
                     Client
@@ -50,6 +52,8 @@ The future interoperability direction includes AWS, Azure, GCP, on-premises and 
                                AI Infrastructure
 
 ```
+
+```text
                 Client
 
                   │
@@ -69,6 +73,8 @@ The future interoperability direction includes AWS, Azure, GCP, on-premises and 
    Replica   Replica   Replica
 
 ```
+
+```text
 	Storage
    	   │
    	   ▼
@@ -80,6 +86,8 @@ The future interoperability direction includes AWS, Azure, GCP, on-premises and 
    	   ▼
     AI Infrastructure
 ```
+
+```text
 BOL
 
         ┌─────────────────────────┐
@@ -107,3 +115,4 @@ BOL
         │ Operations              │
         │ Analytics               │
         └─────────────────────────┘
+```

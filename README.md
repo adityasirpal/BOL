@@ -170,11 +170,15 @@ Whitepaper: in development.
 - Explore the architecture and raise focused questions through [GitHub Issues](https://github.com/adityasirpal/BOL/issues).
 - Suggest documentation improvements or discuss the scope of a proposed contribution before starting substantial work.
 
-## Founder and license
+## Engineering Credits
 
-**Aditya Sirpal — Founder & CEO**
+- [Aditya Sirpal](https://github.com/adityasirpal) — Founder, CEO & Lead Engineer.
+- [OpenAI Codex](https://github.com/codex) — AI-assisted engineering.
+- [Anthropic Claude](https://github.com/claude) — AI-assisted engineering.
 
 Building the Future of the Internet.
+
+## License
 
 BOL's public repository is licensed under the [MIT License](LICENSE).
 
