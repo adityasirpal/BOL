@@ -1,7 +1,7 @@
 <h1 align="center">BOL — The infrastructure is the network.</h1>
 
 <p align="center">
-Verifiable storage across independent machines—designed for AI teams and regulated businesses that need trustworthy data integrity, storage evidence, and auditable durability.
+BOL's goal is verifiable storage across independently owned machines—designed for AI teams and regulated businesses that need trustworthy data integrity, storage evidence, and auditable durability.
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@ Verifiable storage across independent machines—designed for AI teams and regul
 
 **STORE → DISTRIBUTE → VERIFY → PROVE → RECOVER**
 
-BOL is an early-stage, MIT-licensed prototype. It is **not production-ready**.
+BOL is an early-stage, MIT-licensed prototype. It is **not production-ready**. This checkout contains a single-machine control-plane prototype with simulated storage nodes.
 
 Storage-path security hardening is incomplete. Don't expose this prototype to untrusted users or use it with sensitive data.
 
@@ -93,7 +93,7 @@ pytest
 
 ## Customer application milestone
 
-BOL is developing its customer application separately alongside infrastructure security hardening. The customer application is not included in this public prototype checkout and currently uses synthetic storage. The founder first signed in successfully on December 10 in a controlled local environment. Controlled local authentication and synthetic account isolation verification closed on December 12. The first 20 invited testers remain the objective for a future controlled private beta.
+BOL is developing its customer application separately alongside infrastructure security hardening. The customer application is not included in this public prototype checkout. In a controlled local environment, it displayed synthetic file listings scoped to the signed-in account. The founder first signed in successfully with a test account on December 10. Controlled local authentication and synthetic account isolation verification were accepted on December 12. Hosted deployment and live-storage integration remain future work. The first 20 invited testers remain the objective for a future controlled private beta.
 
 ## Development journals
 
@@ -107,7 +107,7 @@ The [journals](docs/dev_journal/) record the project's design work phase by phas
 
 [Open the interactive concept visualization](https://bol-network-visualizer.asirpal11.chatgpt.site)
 
-**Next public visual asset:** a sanitized possession-challenge demonstration showing BOL's byte measurement, historical proof and the unconfigured freshness limit. This is the highest-priority planned visual; it has not been created yet.
+**Next public visual asset:** a sanitized possession-challenge demonstration showing BOL's byte measurement, historical proof and the unconfigured freshness limit. This is the highest-priority planned visual.
 
 ## Roadmap
 
@@ -126,11 +126,11 @@ BOL follows a seven-stage engineering plan. The stages overlap, and a stage is o
 | 2 | Documentation | Ongoing |
 | 3 | Security hardening | **Current focus** |
 | 4 | Possession freshness and renewal | Planned |
-| 5 | Adversarial certification | Planned |
+| 5 | Adversarial certification for controlled deployment | Planned |
 | 6 | Release preparation | Planned |
 | 7 | Controlled first deployment | Planned |
 
-Adversarial certification and release preparation both come before any deployment. Automated repair is a later goal and isn't part of the freshness and renewal stage.
+Adversarial certification and release preparation both come before any deployment. The earlier [Phase 14D closeout](docs/dev_journal/2026-10-22_phase14d_certification_infrastructure.md) was bounded engineering verification, not stage 5. Automated repair is a later goal and isn't part of the freshness and renewal stage.
 
 ### The broader direction
 
