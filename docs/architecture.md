@@ -28,9 +28,9 @@ The public prototype runs on one machine. The storage nodes in this diagram are 
 
 ## Possession milestone and roadmap
 
-BOL has completed a controlled real remote possession challenge over verified HTTPS. The authenticated, database-free Node Agent supplied a synthetic 1-KiB object; BOL measured 1,024 bytes, computed SHA-256 and accepted the response within the server-issued window. This establishes historical assurance, not continuous storage or local-disk residency.
+BOL has completed a controlled real remote possession challenge over verified HTTPS. The authenticated, database-free Node Agent supplied a synthetic 1-KiB object; BOL measured 1,024 bytes, computed SHA-256 and accepted the response within the server-issued window. This establishes historical assurance, not continuous storage or local-disk residency. In the bounded September 28 follow-up, all three challenges produced accepted historical possession results ([September 28 journal](dev_journal/2026-09-28_phase14c_remote_measurement_campaign.md)).
 
-Proof lifetime remains NULL/unconfigured. Current qualifying durability remains zero and unproven; automated renewal and recovery remain future work. [Read the September 23 journal](dev_journal/2026-09-23_phase14c_real_remote_possession.md).
+As of the September 28 campaign, proof lifetime remained NULL/unconfigured and qualifying durability remained zero and unproven. Automated renewal and recovery remain future work. [Read the September 23 journal](dev_journal/2026-09-23_phase14c_real_remote_possession.md).
 
 **Storage → verified possession → freshness/durability → automated recovery → vendor-neutral/cloud-agnostic interoperability → CDN → compute → AI infrastructure**
 
